@@ -10,7 +10,7 @@ import PageHeader from './PageHeader.vue'
         index="03"
         eyebrow="About / 关于"
         title="你好，我是 zsliu。"
-        description="一个喜欢把学到的东西写下来的人。这里是我的公开手记本，也是留给未来的自己的一张地图。"
+        description="记录小脚本、学习笔记和踩坑经验的地方，也是留给未来的一张地图。"
       />
 
       <div class="about-grid">
@@ -21,14 +21,14 @@ import PageHeader from './PageHeader.vue'
               这个小站是做什么的
             </h2>
             <p>
-              平时折腾代码、查资料、解决一些小问题，过一阵子又会忘得差不多。于是我搭了这个地方，把还算有用的东西记下来：一段顺手的小脚本，一次绕了远路的排查，或者某个终于想明白的概念。
+              这个网站用来记录我在学习和动手实践中的一些小收获：一个顺手的小脚本，一段技术笔记，或者某个终于想明白的概念。
             </p>
             <p>
-              不追求写成完整的教程，也不假装什么都懂。这里更像一本摊在桌上的手记——写得真实一点，下一次翻到的时候，能少走一点弯路就够了。
+              不追求写成完整的教程，也不假装什么都懂。希望这里像一本摊开在桌上的手记——写得具体一点，下一次翻到的时候，能少走一点弯路。
             </p>
             <blockquote class="about-quote">
               <p>“先写下来，再慢慢弄懂。”</p>
-              <footer>这个网站的第一条规则</footer>
+              <footer>这个站点想坚持的事</footer>
             </blockquote>
           </section>
 
@@ -63,7 +63,7 @@ import PageHeader from './PageHeader.vue'
               关于这本手记的颜色
             </h2>
             <p>
-              网站的底色是暖纸白，主色取自湖南大学的红——沉稳的朱砂色，配一点赭金和墨蓝。它不是校方页面，只是我偏偏喜欢这一抹抹红，像笔记本封面，也像批改过的手稿。
+              网站的底色是暖纸白，主色取意湖南大学的校色“湖大红”——沉稳的朱砂色，配一点赭金和墨蓝，像一本摊在桌上的手记本。这里不是湖南大学官方页面，只是一个个人学习角落。
             </p>
             <ul class="swatches" aria-label="网站主色板">
               <li class="swatch swatch--red">
@@ -96,7 +96,7 @@ import PageHeader from './PageHeader.vue'
               <span>z</span>
             </div>
             <p class="profile-card__name">zsliu</p>
-            <p class="profile-card__role">湖南大学学生 · 爱折腾代码，也爱把心得写下来</p>
+            <p class="profile-card__role">记录小脚本、学习笔记和踩坑经验</p>
             <dl class="profile-card__facts">
               <div class="profile-card__fact">
                 <dt>站点</dt>
@@ -108,22 +108,16 @@ import PageHeader from './PageHeader.vue'
                   <a href="https://github.com/MoSaint" target="_blank" rel="noopener noreferrer">@MoSaint ↗</a>
                 </dd>
               </div>
-              <div class="profile-card__fact">
-                <dt>新浪微博</dt>
-                <dd>
-                  <a href="https://weibo.com/u/7807483512" target="_blank" rel="noopener noreferrer">@zsliu_share ↗</a>
-                </dd>
-              </div>
             </dl>
-            <p class="profile-card__hint">这份自我介绍还是初稿——等你想好怎么描述自己，我们随时可以把它改得更像你。</p>
+            <p class="profile-card__hint">占位简介（初稿）——等你想好怎么描述自己，随时可以把它改得更像你。</p>
           </div>
 
           <div class="now-card">
-            <p class="now-card__label">Now / 最近在忙</p>
+            <p class="now-card__label">Plan / 打算慢慢写</p>
             <ul class="now-card__list">
-              <li><span class="now-card__dot" aria-hidden="true"></span>把零散的小脚本慢慢整理过来</li>
+              <li><span class="now-card__dot" aria-hidden="true"></span>把平时顺手的小脚本整理过来</li>
               <li><span class="now-card__dot" aria-hidden="true"></span>给每个踩过的坑留一篇手记</li>
-              <li><span class="now-card__dot" aria-hidden="true"></span>练习把想法写得更清楚一点</li>
+              <li><span class="now-card__dot" aria-hidden="true"></span>把想明白的事写得更清楚一点</li>
             </ul>
           </div>
         </aside>

@@ -175,4 +175,13 @@ check('no localhost or dev-server origins leaked into the build', () => {
   }
 })
 
+check('about page is an honest placeholder with only the confirmed GitHub link', () => {
+  const about = read('about.html')
+  assert.match(about, /占位简介（初稿）/, 'about page must label its placeholder introduction')
+  assert.match(about, /https:\/\/github\.com\/MoSaint/, 'about page should link the confirmed GitHub account')
+  for (const unconfirmed of ['湖南大学学生', '新浪微博', 'zsliu_share', 'weibo.com']) {
+    assert.ok(!about.includes(unconfirmed), `about page contains unconfirmed personal detail: ${unconfirmed}`)
+  }
+})
+
 console.log(`\n✓ dist checks passed (${passed}) — ${htmlFiles.length} HTML pages, ready for GitHub Pages.`)
